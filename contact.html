@@ -5,12 +5,17 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
     <!-- Google tag (gtag.js) -->
-    <script async src="https://www.googletagmanager.com/gtag/js?id=G-BH5VVGY72M"></script>
+    <script
+      async
+      src="https://www.googletagmanager.com/gtag/js?id=G-BH5VVGY72M"
+    ></script>
     <script>
       window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-      gtag('config', 'G-BH5VVGY72M');
+      function gtag() {
+        dataLayer.push(arguments);
+      }
+      gtag("js", new Date());
+      gtag("config", "G-BH5VVGY72M");
     </script>
 
     <!-- Favicon -->
@@ -35,7 +40,7 @@
 
       .private-portal-column {
         min-width: 0;
-        transform: translateX(-70px);
+        transform: none;
       }
 
       .private-portal-card {
@@ -103,7 +108,9 @@
         font-size: 15px;
         font-weight: 700;
         cursor: pointer;
-        transition: background 0.2s ease, transform 0.2s ease;
+        transition:
+          background 0.2s ease,
+          transform 0.2s ease;
       }
 
       .private-portal-button:hover {
@@ -178,37 +185,90 @@
       <section class="contact-content">
         <div class="contact-container">
           <div class="contact-layout">
-            <aside class="private-portal-column" id="private-portal" aria-label="Private portal access">
+            <aside
+              class="private-portal-column"
+              id="private-portal"
+              aria-label="Private portal access"
+            >
               <div class="private-portal-card">
                 <h2>Private Portal</h2>
                 <p>Secure access for authorized users.</p>
-                <form class="private-portal-form" action="https://kw-controls-portal.teck3618.workers.dev/portal-login" method="POST">
+                <form
+                  class="private-portal-form"
+                  action="https://kw-controls-portal.teck3618.workers.dev/portal-login"
+                  method="POST"
+                >
                   <label for="portal-access-code">Access code</label>
-                  <input class="private-portal-input" id="portal-access-code" name="access_code" type="password" autocomplete="one-time-code" required />
-                  <div class="private-portal-error" id="private-portal-error" role="alert">Invalid access code. Please try again.</div>
-                  <button class="private-portal-button" type="submit">Sign In</button>
+                  <input
+                    class="private-portal-input"
+                    id="portal-access-code"
+                    name="access_code"
+                    type="password"
+                    autocomplete="one-time-code"
+                    required
+                  />
+                  <div
+                    class="private-portal-error"
+                    id="private-portal-error"
+                    role="alert"
+                  >
+                    Invalid access code. Please try again.
+                  </div>
+                  <button class="private-portal-button" type="submit">
+                    Sign In
+                  </button>
                 </form>
               </div>
             </aside>
             <div class="contact-form-column">
               <h2>Let’s Discuss Your Project</h2>
-              <p>Looking for PLC programming, troubleshooting, commissioning, or automation upgrade support?</p>
-              <p>Send us a message or email us and we’ll get back to you as soon as possible.</p>
-              <form class="contact-form" action="https://formsubmit.co/teck3618@gmail.com" method="POST">
+              <p>
+                Looking for PLC programming, troubleshooting, commissioning, or
+                automation upgrade support?
+              </p>
+              <p>
+                Send us a message or email us and we’ll get back to you as soon
+                as possible.
+              </p>
+              <form
+                class="contact-form"
+                action="https://formsubmit.co/teck3618@gmail.com"
+                method="POST"
+              >
                 <input type="hidden" name="_captcha" value="false" />
                 <input type="hidden" name="_template" value="table" />
                 <input type="text" name="name" placeholder="Name" required />
                 <input type="email" name="email" placeholder="Email" required />
-                <input class="subject" type="text" name="subject" placeholder="Subject" required />
-                <textarea class="message" name="message" placeholder="Tell us about your project..." required></textarea>
+                <input
+                  class="subject"
+                  type="text"
+                  name="subject"
+                  placeholder="Subject"
+                  required
+                />
+                <textarea
+                  class="message"
+                  name="message"
+                  placeholder="Tell us about your project..."
+                  required
+                ></textarea>
                 <button type="submit">Send Message</button>
               </form>
             </div>
             <div class="contact-map-column">
               <h2>Service Location</h2>
-              <p>Based in Vancouver, serving industrial automation customers throughout Canada and the United States.</p>
+              <p>
+                Based in Vancouver, serving industrial automation customers
+                throughout Canada and the United States.
+              </p>
               <div class="map-container">
-                <iframe src="https://www.google.com/maps?q=Vancouver,+British+Columbia,+Canada&output=embed" title="KW Controls Service Area" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+                <iframe
+                  src="https://www.google.com/maps?q=Vancouver,+British+Columbia,+Canada&output=embed"
+                  title="KW Controls Service Area"
+                  loading="lazy"
+                  allowfullscreen
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
               </div>
             </div>
           </div>
@@ -225,7 +285,11 @@
         </div>
         <div class="footer-contact">
           Contact:
-          <a class="email-button" href="mailto:KW%20Controls%20<teck3618@gmail.com>?subject=Automation%20Project%20Inquiry&body=Hello%20KW%20Controls,%0A%0AI%20would%20like%20to%20discuss%20an%20automation%20project.">Email Us</a>
+          <a
+            class="email-button"
+            href="mailto:KW%20Controls%20<teck3618@gmail.com>?subject=Automation%20Project%20Inquiry&body=Hello%20KW%20Controls,%0A%0AI%20would%20like%20to%20discuss%20an%20automation%20project."
+            >Email Us</a
+          >
         </div>
       </div>
       <div class="copyright-bar">© 2026 KW Controls. All Rights Reserved.</div>
@@ -234,7 +298,9 @@
     <script>
       const portalParams = new URLSearchParams(window.location.search);
       if (portalParams.get("portal_error") === "1") {
-        document.getElementById("private-portal-error")?.classList.add("visible");
+        document
+          .getElementById("private-portal-error")
+          ?.classList.add("visible");
       }
     </script>
   </body>
