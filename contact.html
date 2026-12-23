@@ -39,29 +39,6 @@
         gap: 36px;
       }
 
-      .profile-links {
-        margin-top: 24px;
-        padding: 24px;
-        background: #fff;
-        border: 1px solid #dbe3ec;
-        border-radius: 10px;
-      }
-
-      .profile-links a {
-        display: inline-block;
-        color: var(--accent-blue);
-        font-weight: 700;
-        margin-bottom: 4px;
-      }
-
-      .profile-links p {
-        margin-bottom: 20px;
-      }
-
-      .profile-links p:last-child {
-        margin-bottom: 0;
-      }
-
       .private-portal-column {
         min-width: 0;
         transform: none;
@@ -280,13 +257,16 @@
               </form>
             </div>
             <div class="contact-map-column">
-              <h2>Find Me Online</h2>
+              <h2>My Location</h2>
               <p>Vancouver, British Columbia, Canada</p>
-              <div class="profile-links">
-                <a href="https://kuiwu.teck3618.workers.dev/">Personal Portfolio</a>
-                <p>My engineering background and selected work.</p>
-                <a href="https://github.com/kwcontrols">GitHub</a>
-                <p>My public technical projects and learning experiments.</p>
+              <div class="map-container">
+                <iframe
+                  src="https://www.google.com/maps?q=Vancouver,+British+Columbia,+Canada&output=embed"
+                  title="My Location: Vancouver, British Columbia, Canada"
+                  loading="lazy"
+                  allowfullscreen
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
               </div>
             </div>
           </div>
@@ -310,9 +290,7 @@
           >
         </div>
       </div>
-      <div class="copyright-bar">
-        © 2026 KW Controls · An independent personal website, not affiliated with or endorsed by my employer.
-      </div>
+      <div class="copyright-bar">© 2026 KW Controls. All Rights Reserved.</div>
     </footer>
     <script src="js/script.js"></script>
     <script>
