@@ -27,6 +27,7 @@
     <meta name="theme-color" content="#082B70" />
 
     <title>Contact | KW Controls</title>
+    <meta name="description" content="Connect with Kui Wu about personal technical interests, learning, and feedback on KW Controls." />
     <link rel="stylesheet" href="css/style.css" />
     <style>
       .contact-container {
@@ -36,6 +37,29 @@
       .contact-layout {
         grid-template-columns: 240px minmax(0, 1fr) minmax(0, 1fr);
         gap: 36px;
+      }
+
+      .profile-links {
+        margin-top: 24px;
+        padding: 24px;
+        background: #fff;
+        border: 1px solid #dbe3ec;
+        border-radius: 10px;
+      }
+
+      .profile-links a {
+        display: inline-block;
+        color: var(--accent-blue);
+        font-weight: 700;
+        margin-bottom: 4px;
+      }
+
+      .profile-links p {
+        margin-bottom: 20px;
+      }
+
+      .profile-links p:last-child {
+        margin-bottom: 0;
       }
 
       .private-portal-column {
@@ -173,7 +197,7 @@
       <div class="menu-toggle" id="mobile-menu">☰</div>
       <ul class="nav-links">
         <li><a href="index.html">Home</a></li>
-        <li><a href="index.html#services">Services</a></li>
+        <li><a href="index.html#technical-focus">Technical Focus</a></li>
         <li><a href="about.html">About</a></li>
         <li><a href="contact.html">Contact</a></li>
       </ul>
@@ -221,14 +245,14 @@
               </div>
             </aside>
             <div class="contact-form-column">
-              <h2>Let’s Discuss Your Project</h2>
+              <h2>Connect With Me</h2>
               <p>
-                Looking for PLC programming, troubleshooting, commissioning, or
-                automation upgrade support?
+                Have feedback on the website or want to exchange ideas about
+                industrial automation, technology, or learning?
               </p>
               <p>
-                Send us a message or email us and we’ll get back to you as soon
-                as possible.
+                Feel free to send me a personal message. Please do not include
+                confidential or employer-related information.
               </p>
               <form
                 class="contact-form"
@@ -249,26 +273,20 @@
                 <textarea
                   class="message"
                   name="message"
-                  placeholder="Tell us about your project..."
+                  placeholder="Share your feedback or technical interests..."
                   required
                 ></textarea>
                 <button type="submit">Send Message</button>
               </form>
             </div>
             <div class="contact-map-column">
-              <h2>Service Location</h2>
-              <p>
-                Based in Vancouver, serving industrial automation customers
-                throughout Canada and the United States.
-              </p>
-              <div class="map-container">
-                <iframe
-                  src="https://www.google.com/maps?q=Vancouver,+British+Columbia,+Canada&output=embed"
-                  title="KW Controls Service Area"
-                  loading="lazy"
-                  allowfullscreen
-                  referrerpolicy="no-referrer-when-downgrade"
-                ></iframe>
+              <h2>Find Me Online</h2>
+              <p>Vancouver, British Columbia, Canada</p>
+              <div class="profile-links">
+                <a href="https://kuiwu.teck3618.workers.dev/">Personal Portfolio</a>
+                <p>My engineering background and selected work.</p>
+                <a href="https://github.com/kwcontrols">GitHub</a>
+                <p>My public technical projects and learning experiments.</p>
               </div>
             </div>
           </div>
@@ -287,12 +305,14 @@
           Contact:
           <a
             class="email-button"
-            href="mailto:KW%20Controls%20<teck3618@gmail.com>?subject=Automation%20Project%20Inquiry&body=Hello%20KW%20Controls,%0A%0AI%20would%20like%20to%20discuss%20an%20automation%20project."
-            >Email Us</a
+            href="mailto:teck3618@gmail.com?subject=KW%20Controls%20Website%20Feedback"
+            >Email Me</a
           >
         </div>
       </div>
-      <div class="copyright-bar">© 2026 KW Controls. All Rights Reserved.</div>
+      <div class="copyright-bar">
+        © 2026 KW Controls · An independent personal website, not affiliated with or endorsed by my employer.
+      </div>
     </footer>
     <script src="js/script.js"></script>
     <script>

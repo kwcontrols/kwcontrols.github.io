@@ -220,7 +220,7 @@ section h2 {
 }
 
 /* Offset anchor scrolling for sticky navigation */
-#services {
+#technical-focus {
   scroll-margin-top: 90px;
 }
 
@@ -411,7 +411,7 @@ footer {
   margin: 0 auto;
 }
 
-/* Who We Are and Our Mission */
+/* About-page section headings */
 .about-content h2 {
   margin: 0 0 20px;
 
